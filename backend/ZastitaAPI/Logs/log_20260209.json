@@ -1,0 +1,59 @@
+{"Timestamp":"2026-02-09T18:14:18.0868025Z","Category":"Encryption","Action":"ManualEncrypt","Details":"File: \u0417\u0430\u0448\u0442\u0438\u0442\u0430 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u0458\u0430 - \u043F\u0440\u043E\u0458\u0435\u043A\u0430\u0442 2025.pdf, Algorithm: A5/1"}
+{"Timestamp":"2026-02-09T18:18:08.7428024Z","Category":"Encryption","Action":"ManualEncrypt","Details":"File: WIN_20231203_14_23_52_Pro.jpg, Algorithm: A5/1"}
+{"Timestamp":"2026-02-09T18:18:38.1200794Z","Category":"TCP","Action":"ServerStarted","Details":"Listening on port 8888"}
+{"Timestamp":"2026-02-09T18:18:38.1278719Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-09T18:18:58.1697734Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027WIN_20231203_14_23_52_Pro.jpg.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-09T18:19:00.2648602Z","Category":"TCP","Action":"FileSent","Details":"File: WIN_20231203_14_23_52_Pro.jpg.encrypted, Size: 152140 bytes, Destination: localhost:8888"}
+{"Timestamp":"2026-02-09T18:19:00.2675168Z","Category":"TCP","Action":"FileReceived","Details":"Size: 152140 bytes"}
+{"Timestamp":"2026-02-09T18:19:00.754674Z","Category":"TCP","Action":"AutoDecrypted","Details":"File: WIN_20231203_14_23_52_Pro.jpg, Algorithm: A5/1"}
+{"Timestamp":"2026-02-09T18:19:00.7572355Z","Category":"TCP","Action":"FileReceivedEvent","Details":"File: WIN_20231203_14_23_52_Pro.jpg, Decrypted: True"}
+{"Timestamp":"2026-02-09T18:19:22.8139301Z","Category":"TCP","Action":"FileDeleted","Details":"File: WIN_20231203_14_23_52_Pro.jpg"}
+{"Timestamp":"2026-02-09T18:19:34.6992041Z","Category":"TCP","Action":"ServerStopped","Details":"TCP server stopped"}
+{"Timestamp":"2026-02-09T18:19:34.7003491Z","Category":"TCP","Action":"Zaustavljanje servera","Details":"TCP server je zaustavljen."}
+{"Timestamp":"2026-02-09T18:21:54.967312Z","Category":"Encryption","Action":"ManualEncrypt","Details":"File: ZASTITA.txt, Algorithm: XTEA"}
+{"Timestamp":"2026-02-09T18:22:20.837191Z","Category":"TCP","Action":"ServerStopped","Details":"TCP server stopped"}
+{"Timestamp":"2026-02-09T18:22:20.8407236Z","Category":"TCP","Action":"ServerStarted","Details":"Listening on port 8888"}
+{"Timestamp":"2026-02-09T18:22:20.8421605Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-09T18:22:34.4722564Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027ZASTITA.txt.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-09T18:22:36.5016042Z","Category":"TCP","Action":"FileSent","Details":"File: ZASTITA.txt.encrypted, Size: 264 bytes, Destination: localhost:8888"}
+{"Timestamp":"2026-02-09T18:22:36.5016253Z","Category":"TCP","Action":"FileReceived","Details":"Size: 264 bytes"}
+{"Timestamp":"2026-02-09T18:22:36.5073284Z","Category":"TCP","Action":"AutoDecrypted","Details":"File: ZASTITA.txt, Algorithm: XTEA"}
+{"Timestamp":"2026-02-09T18:22:36.5082348Z","Category":"TCP","Action":"FileReceivedEvent","Details":"File: ZASTITA.txt, Decrypted: True"}
+{"Timestamp":"2026-02-09T18:24:36.8002138Z","Category":"TCP","Action":"FileDeleted","Details":"File: ZASTITA.txt"}
+{"Timestamp":"2026-02-09T18:41:22.0580281Z","Category":"Encryption","Action":"ManualEncrypt","Details":"File: ZASTITA.txt, Algorithm: A5/1"}
+{"Timestamp":"2026-02-09T18:41:44.0453642Z","Category":"Metadata","Action":"ReadHeader","Details":"File: ZASTITA.txt, Algorithm: A5/1, Hash: BLAKE, Valid: True"}
+{"Timestamp":"2026-02-09T18:41:44.0464096Z","Category":"HashVerification","Action":"Verifikacija","Details":"File: ZASTITA.txt, Expected: lJvb64elWWBhRVfi\u002BfaaLJ1C7BBR2XK3wX6SOc6Krl8=, Computed: lJvb64elWWBhRVfi\u002BfaaLJ1C7BBR2XK3wX6SOc6Krl8=, Valid: True"}
+{"Timestamp":"2026-02-09T18:41:56.6561069Z","Category":"Metadata","Action":"ReadHeader","Details":"File: ZASTITA.txt, Algorithm: A5/1, Hash: BLAKE, Valid: True"}
+{"Timestamp":"2026-02-09T18:41:56.6578029Z","Category":"HashVerification","Action":"Verifikacija","Details":"File: ZASTITA.txt, Expected: lJvb64elWWBhRVfi\u002BfaaLJ1C7BBR2XK3wX6SOc6Krl8=, Computed: lJvb64elWWBhRVfi\u002BfaaLJ1C7BBR2XK3wX6SOc6Krl8=, Valid: True"}
+{"Timestamp":"2026-02-09T18:41:57.7396335Z","Category":"Metadata","Action":"ReadHeader","Details":"File: ZASTITA.txt, Algorithm: A5/1, Hash: BLAKE, Valid: True"}
+{"Timestamp":"2026-02-09T18:41:57.741257Z","Category":"HashVerification","Action":"Verifikacija","Details":"File: ZASTITA.txt, Expected: lJvb64elWWBhRVfi\u002BfaaLJ1C7BBR2XK3wX6SOc6Krl8=, Computed: lJvb64elWWBhRVfi\u002BfaaLJ1C7BBR2XK3wX6SOc6Krl8=, Valid: True"}
+{"Timestamp":"2026-02-09T18:42:06.9740824Z","Category":"Decryption","Action":"ManualDecrypt","Details":"File: ZASTITA.txt, Algorithm: A5/1"}
+{"Timestamp":"2026-02-09T18:42:10.4890441Z","Category":"Metadata","Action":"ReadHeader","Details":"File: ZASTITA.txt, Algorithm: A5/1, Hash: BLAKE, Valid: True"}
+{"Timestamp":"2026-02-09T18:42:10.4941208Z","Category":"HashVerification","Action":"Verifikacija","Details":"File: ZASTITA.txt, Expected: lJvb64elWWBhRVfi\u002BfaaLJ1C7BBR2XK3wX6SOc6Krl8=, Computed: lJvb64elWWBhRVfi\u002BfaaLJ1C7BBR2XK3wX6SOc6Krl8=, Valid: True"}
+{"Timestamp":"2026-02-09T18:42:11.8780494Z","Category":"Metadata","Action":"ReadHeader","Details":"File: ZASTITA.txt, Algorithm: A5/1, Hash: BLAKE, Valid: True"}
+{"Timestamp":"2026-02-09T18:42:11.8809513Z","Category":"HashVerification","Action":"Verifikacija","Details":"File: ZASTITA.txt, Expected: lJvb64elWWBhRVfi\u002BfaaLJ1C7BBR2XK3wX6SOc6Krl8=, Computed: lJvb64elWWBhRVfi\u002BfaaLJ1C7BBR2XK3wX6SOc6Krl8=, Valid: True"}
+{"Timestamp":"2026-02-09T18:42:50.7048203Z","Category":"TCP","Action":"ServerStarted","Details":"Listening on port 8888"}
+{"Timestamp":"2026-02-09T18:42:50.7147403Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-09T18:43:01.6798879Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027ZASTITA.txt (1).encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-09T18:43:03.7650371Z","Category":"TCP","Action":"FileSent","Details":"File: ZASTITA.txt (1).encrypted, Size: 269 bytes, Destination: localhost:8888"}
+{"Timestamp":"2026-02-09T18:43:03.7710541Z","Category":"TCP","Action":"FileReceived","Details":"Size: 269 bytes"}
+{"Timestamp":"2026-02-09T18:43:03.7728448Z","Category":"TCP","Action":"MetadataRead","Details":"File: ZASTITA.txt, Algorithm: A5/1, Hash Algorithm: BLAKE"}
+{"Timestamp":"2026-02-09T18:43:03.776163Z","Category":"HashVerification","Action":"Verifikacija","Details":"File: ZASTITA.txt, Expected: lJvb64elWWBhRVfi\u002Bfaa..., Computed: lJvb64elWWBhRVfi\u002Bfaa..., Valid: True"}
+{"Timestamp":"2026-02-09T18:43:03.7887487Z","Category":"TCP","Action":"AutoDecrypted","Details":"File: ZASTITA.txt, Algorithm: A5/1, Original Size: 14 bytes"}
+{"Timestamp":"2026-02-09T18:43:03.7912955Z","Category":"TCP","Action":"FileReceivedEvent","Details":"File: ZASTITA.txt, Decrypted: True"}
+{"Timestamp":"2026-02-09T18:46:21.9714613Z","Category":"Encryption","Action":"ManualEncrypt","Details":"File: WIN_20230128_19_12_18_Pro.jpg, Algorithm: A5/1"}
+{"Timestamp":"2026-02-09T18:46:44.0157768Z","Category":"Decryption","Action":"ManualDecrypt","Details":"File: WIN_20230128_19_12_18_Pro.jpg, Algorithm: A5/1"}
+{"Timestamp":"2026-02-09T18:46:53.0735525Z","Category":"Metadata","Action":"ReadHeader","Details":"File: WIN_20230128_19_12_18_Pro.jpg, Algorithm: A5/1, Hash: BLAKE, Valid: True"}
+{"Timestamp":"2026-02-09T18:46:53.0751689Z","Category":"HashVerification","Action":"Verifikacija","Details":"File: WIN_20230128_19_12_18_Pro.jpg, Expected: dFAcfE78Ij6h2TWWFNnGN1PZsVcF8Ad3Y28jcKJ9eM0=, Computed: dFAcfE78Ij6h2TWWFNnGN1PZsVcF8Ad3Y28jcKJ9eM0=, Valid: True"}
+{"Timestamp":"2026-02-09T18:47:28.6360658Z","Category":"TCP","Action":"ServerStopped","Details":"TCP server stopped"}
+{"Timestamp":"2026-02-09T18:47:28.6379217Z","Category":"TCP","Action":"ServerStarted","Details":"Listening on port 8888"}
+{"Timestamp":"2026-02-09T18:47:28.6391953Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-09T18:47:41.7958831Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027WIN_20230128_19_12_18_Pro.jpg.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-09T18:47:43.8478436Z","Category":"TCP","Action":"FileSent","Details":"File: WIN_20230128_19_12_18_Pro.jpg.encrypted, Size: 165980 bytes, Destination: localhost:8888"}
+{"Timestamp":"2026-02-09T18:47:43.8492765Z","Category":"TCP","Action":"FileReceived","Details":"Size: 165980 bytes"}
+{"Timestamp":"2026-02-09T18:47:43.8503185Z","Category":"TCP","Action":"MetadataRead","Details":"File: WIN_20230128_19_12_18_Pro.jpg, Algorithm: A5/1, Hash Algorithm: BLAKE"}
+{"Timestamp":"2026-02-09T18:47:43.8542755Z","Category":"HashVerification","Action":"Verifikacija","Details":"File: WIN_20230128_19_12_18_Pro.jpg, Expected: dFAcfE78Ij6h2TWWFNnG..., Computed: dFAcfE78Ij6h2TWWFNnG..., Valid: True"}
+{"Timestamp":"2026-02-09T18:47:44.3723744Z","Category":"TCP","Action":"AutoDecrypted","Details":"File: WIN_20230128_19_12_18_Pro.jpg, Algorithm: A5/1, Original Size: 165708 bytes"}
+{"Timestamp":"2026-02-09T18:47:44.3732253Z","Category":"TCP","Action":"FileReceivedEvent","Details":"File: WIN_20230128_19_12_18_Pro.jpg, Decrypted: True"}
+{"Timestamp":"2026-02-09T19:01:10.4674579Z","Category":"TCP","Action":"FileDeleted","Details":"File: WIN_20230128_19_12_18_Pro.jpg"}
+{"Timestamp":"2026-02-09T19:01:12.7384926Z","Category":"TCP","Action":"ClearedReceived","Details":"All received files cleared"}

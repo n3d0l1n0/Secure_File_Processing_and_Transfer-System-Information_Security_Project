@@ -1,0 +1,438 @@
+{"Timestamp":"2026-02-11T23:48:08.5028484Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: WIN_20230128_19_12_15_Pro.jpg, Algoritam: A5/1"}
+{"Timestamp":"2026-02-11T23:48:29.3313515Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-11T23:48:33.1658297Z","Category":"TCP","Action":"Zaustavljanje servera","Details":"TCP server je zaustavljen."}
+{"Timestamp":"2026-02-11T23:48:55.3190669Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027WIN_20230128_19_12_15_Pro.jpg.encrypted\u0027 na adresu localhost:5000."}
+{"Timestamp":"2026-02-11T23:48:57.365424Z","Category":"TCP","Action":"Fajl poslat","Details":"Fajl: WIN_20230128_19_12_15_Pro.jpg.encrypted, Veli\u010Dina: 163601 bajtova, Destinacija: localhost:5000"}
+{"Timestamp":"2026-02-11T23:53:31.351142Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-11T23:54:26.6068225Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 249 bajtova"}
+{"Timestamp":"2026-02-11T23:54:26.6183871Z","Category":"TCP","Action":"Gre\u0161ka","Details":"Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection."}
+{"Timestamp":"2026-02-12T00:10:10.0610178Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: CFA certifikat 2020.pdf, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T00:10:32.3913713Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027CFA certifikat 2020.pdf.encrypted\u0027 na adresu localhost:5000."}
+{"Timestamp":"2026-02-12T00:10:34.4265406Z","Category":"TCP","Action":"Fajl poslat","Details":"Fajl: CFA certifikat 2020.pdf.encrypted, Veli\u010Dina: 492042 bajtova, Destinacija: localhost:5000"}
+{"Timestamp":"2026-02-12T00:13:19.4470454Z","Category":"TCP","Action":"Uspeh","Details":"Primljen i dekriptovan: Neda Stojanovi\u0107.pdf"}
+{"Timestamp":"2026-02-12T00:13:19.4503899Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: Neda Stojanovi\u0107.pdf, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T00:13:34.132572Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T00:14:09.1331073Z","Category":"TCP","Action":"File obrisan","Details":"Fajl: Neda Stojanovi\u0107.pdf"}
+{"Timestamp":"2026-02-12T00:21:19.371653Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T00:21:26.4705182Z","Category":"TCP","Action":"Gre\u0161ka","Details":"HandleClient: A5/1 zahteva klju\u010D od ta\u010Dno 8 bajtova. (Parameter \u0027key\u0027)"}
+{"Timestamp":"2026-02-12T00:24:11.7202338Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T00:24:16.9226758Z","Category":"TCP","Action":"Uspeh","Details":"Primljen i dekriptovan: PitanjaGM.pdf"}
+{"Timestamp":"2026-02-12T00:24:16.9234771Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: PitanjaGM.pdf, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T00:38:52.6475669Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: Youtube\u017Dalba.3-Ep1.jpeg, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T00:39:54.9987884Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: Youtube\u017Dalba.3-Ep1.jpeg, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T00:40:45.4450458Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: Youtube\u017Dalba-Ep1.jpeg, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T00:40:52.7121752Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T00:40:52.7167648Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T00:40:52.7180544Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T00:41:04.6273348Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027Youtube\u017Dalba-Ep1.jpeg.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T00:41:06.6606176Z","Category":"TCP","Action":"Fajl poslat","Details":"Youtube\u017Dalba-Ep1.jpeg.encrypted (235937 B) \u2192 localhost:8888"}
+{"Timestamp":"2026-02-12T00:41:07.1981307Z","Category":"TCP","Action":"\u2705 Uspeh","Details":"Primljen i dekriptovan: Youtube\u017Dalba-Ep1.jpeg (235697 B)"}
+{"Timestamp":"2026-02-12T00:41:07.1998907Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: Youtube\u017Dalba-Ep1.jpeg, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T00:43:27.3327717Z","Category":"TCP","Action":"File obrisan","Details":"Fajl: PitanjaGM.pdf"}
+{"Timestamp":"2026-02-12T00:47:24.8380765Z","Category":"TCP","Action":"File obrisan","Details":"Fajl: dekodirano_Youtube\u017Dalba-Ep1.jpeg"}
+{"Timestamp":"2026-02-12T00:49:44.0399871Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D02_Vizija_Sistema.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T00:49:55.9552487Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T00:49:55.9596288Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T00:50:10.932376Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027D02_Vizija_Sistema.docx.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T00:50:12.9855355Z","Category":"TCP","Action":"Fajl poslat","Details":"D02_Vizija_Sistema.docx.encrypted (58072 B) \u2192 localhost:8888"}
+{"Timestamp":"2026-02-12T00:50:13.141009Z","Category":"TCP","Action":"\u2705 Uspeh","Details":"Primljen i dekriptovan: D02_Vizija_Sistema.docx (57836 B)"}
+{"Timestamp":"2026-02-12T00:50:13.142719Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: D02_Vizija_Sistema.docx, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T00:55:15.5361523Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D04_Spec_Zahteva.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T00:55:25.0639742Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T00:55:25.069856Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T00:55:35.5875015Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027D04_Spec_Zahteva.docx.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T00:55:37.6501687Z","Category":"TCP","Action":"Fajl poslat","Details":"D04_Spec_Zahteva.docx.encrypted (373190 B) \u2192 localhost:8888"}
+{"Timestamp":"2026-02-12T00:55:37.6979886Z","Category":"TCP","Action":"\u274C Gre\u0161ka","Details":"HandleClient: XTEA zahteva klju\u010D od 16 bajtova.\nStackTrace:    at ZastitaAPI.Services.CryptoService.DecryptFile(Byte[] fullPacket, String algorithm, Byte[] key, FileMetadata\u0026 metadata) in C:\\Users\\nstoj\\Desktop\\ProjekatZastita\\backend\\ZastitaAPI\\Services\\CryptoServices.cs:line 120\r\n   at ZastitaAPI.Services.TcpFileTransferService.HandleClient(TcpClient client) in C:\\Users\\nstoj\\Desktop\\ProjekatZastita\\backend\\ZastitaAPI\\Services\\TcpFileTransferService.cs:line 99"}
+{"Timestamp":"2026-02-12T01:06:18.2987609Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D02_Vizija_Sistema.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T01:06:29.8162395Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T01:06:29.8205668Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T01:06:40.6460907Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027D02_Vizija_Sistema.docx.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T01:06:42.7108173Z","Category":"TCP","Action":"Fajl poslat","Details":"D02_Vizija_Sistema.docx.encrypted (58072 B) \u2192 localhost:8888"}
+{"Timestamp":"2026-02-12T01:06:42.713356Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 58072 bajtova"}
+{"Timestamp":"2026-02-12T01:06:42.7323528Z","Category":"TCP","Action":"Gre\u0161ka","Details":"Fajl: D02_Vizija_Sistema.docx, Hash verifikacija neuspe\u0161na!"}
+{"Timestamp":"2026-02-12T01:07:01.5652611Z","Category":"TCP","Action":"Obri\u0161i primljene","Details":"Svi primljeni fajlovi su izbrisani."}
+{"Timestamp":"2026-02-12T01:07:07.9987347Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027D02_Vizija_Sistema.docx.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T01:07:10.0228606Z","Category":"TCP","Action":"Fajl poslat","Details":"D02_Vizija_Sistema.docx.encrypted (58072 B) \u2192 localhost:8888"}
+{"Timestamp":"2026-02-12T01:07:10.0229351Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 58072 bajtova"}
+{"Timestamp":"2026-02-12T01:07:10.0374661Z","Category":"TCP","Action":"Gre\u0161ka","Details":"Fajl: D02_Vizija_Sistema.docx, Hash verifikacija neuspe\u0161na!"}
+{"Timestamp":"2026-02-12T01:16:52.4982218Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D06_Plan_testiranja.doc, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T01:17:04.5783329Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T01:17:04.5793815Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T01:17:04.5807546Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T01:17:14.5521872Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027D06_Plan_testiranja.doc.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T01:17:16.5956879Z","Category":"TCP","Action":"Fajl poslat","Details":"D06_Plan_testiranja.doc.encrypted (182509 B) \u2192 localhost:8888"}
+{"Timestamp":"2026-02-12T01:17:16.6016799Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 182509 bajtova"}
+{"Timestamp":"2026-02-12T01:17:17.3093039Z","Category":"TCP","Action":"Dekripcija uspe\u0161na","Details":"Fajl: D06_Plan_testiranja.doc, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T01:17:17.3121658Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: D06_Plan_testiranja.doc, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T01:27:43.7660979Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D08_Kor_Uputstvo.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T01:27:53.5669542Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T01:27:53.5679444Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T01:27:53.5689014Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T01:28:06.1707765Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027D08_Kor_Uputstvo.docx.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T01:28:08.2183528Z","Category":"TCP","Action":"Fajl poslat","Details":"D08_Kor_Uputstvo.docx.encrypted (2967179 B) \u2192 localhost:8888"}
+{"Timestamp":"2026-02-12T01:28:08.2339902Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 2967179 bajtova"}
+{"Timestamp":"2026-02-12T01:28:15.1963577Z","Category":"TCP","Action":"Dekripcija uspe\u0161na","Details":"Fajl: D08_Kor_Uputstvo.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T01:28:15.1971719Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: D08_Kor_Uputstvo.docx, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T01:28:19.3731197Z","Category":"TCP","Action":"File obrisan","Details":"Fajl: D06_Plan_testiranja.doc"}
+{"Timestamp":"2026-02-12T01:29:04.2368833Z","Category":"Dekripcija","Action":"Ru\u010Dna dekripcija","Details":"Fajl: D08_Kor_Uputstvo.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T01:36:05.3949852Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D02_Vizija_Sistema.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T01:36:19.7795051Z","Category":"Dekripcija","Action":"Ru\u010Dna dekripcija","Details":"Fajl: D02_Vizija_Sistema.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T01:40:32.4277991Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D04_Spec_Zahteva.docx, Algoritam: XTEA"}
+{"Timestamp":"2026-02-12T01:40:54.4388379Z","Category":"Gre\u0161ka","Action":"Dekripcija neuspe\u0161na","Details":"System.Exception: He\u0161 verifikacija neuspe\u0161na.\r\n   at ZastitaAPI.Services.CryptoService.DecryptFile(Byte[] encryptedFileData, String algorithm, Byte[] key, FileMetadata\u0026 metadata)\r\n   at ZastitaAPI.Controllers.CryptoController.DecryptFile(IFormFile file, String algorithm, String key)"}
+{"Timestamp":"2026-02-12T01:41:13.9304596Z","Category":"Gre\u0161ka","Action":"Dekripcija neuspe\u0161na","Details":"System.Exception: He\u0161 verifikacija neuspe\u0161na.\r\n   at ZastitaAPI.Services.CryptoService.DecryptFile(Byte[] encryptedFileData, String algorithm, Byte[] key, FileMetadata\u0026 metadata)\r\n   at ZastitaAPI.Controllers.CryptoController.DecryptFile(IFormFile file, String algorithm, String key)"}
+{"Timestamp":"2026-02-12T01:41:34.0362212Z","Category":"Gre\u0161ka","Action":"Enkripcija neuspe\u0161na","Details":"System.ArgumentException: Nepodr\u017Ean algoritam: OFB\r\n   at ZastitaAPI.Services.CryptoService.EncryptFile(Byte[] fileData, String fileName, String algorithm, Byte[] key, FileMetadata\u0026 metadata)\r\n   at ZastitaAPI.Controllers.CryptoController.EncryptFile(IFormFile file, String algorithm, String key)"}
+{"Timestamp":"2026-02-12T01:41:36.5170811Z","Category":"Gre\u0161ka","Action":"Enkripcija neuspe\u0161na","Details":"System.ArgumentException: Nepodr\u017Ean algoritam: OFB\r\n   at ZastitaAPI.Services.CryptoService.EncryptFile(Byte[] fileData, String fileName, String algorithm, Byte[] key, FileMetadata\u0026 metadata)\r\n   at ZastitaAPI.Controllers.CryptoController.EncryptFile(IFormFile file, String algorithm, String key)"}
+{"Timestamp":"2026-02-12T01:43:41.5923273Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D05_Arh_projekat_Binky.docx, Algoritam: OFB"}
+{"Timestamp":"2026-02-12T01:44:04.7597695Z","Category":"Gre\u0161ka","Action":"Dekripcija neuspe\u0161na","Details":"System.Exception: Algoritam u metadata (OFB) ne odgovara zadatom (XTEA-OFB).\r\n   at ZastitaAPI.Controllers.CryptoController.DecryptFile(IFormFile file, String algorithm, String key)"}
+{"Timestamp":"2026-02-12T01:44:45.5239413Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D02_Vizija_Sistema.docx, Algoritam: OFB"}
+{"Timestamp":"2026-02-12T01:44:59.3693737Z","Category":"Gre\u0161ka","Action":"Dekripcija neuspe\u0161na","Details":"System.ArgumentException: Nepodr\u017Ean algoritam.\r\n   at ZastitaAPI.Services.CryptoService.DecryptFile(Byte[] encryptedFileData, String algorithm, Byte[] key, FileMetadata\u0026 metadata)\r\n   at ZastitaAPI.Controllers.CryptoController.DecryptFile(IFormFile file, String algorithm, String key)"}
+{"Timestamp":"2026-02-12T01:46:06.2986687Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D06_Plan_testiranja.doc, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T01:46:23.4248003Z","Category":"Dekripcija","Action":"Ru\u010Dna dekripcija","Details":"Fajl: D06_Plan_testiranja.doc, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T01:47:01.8781752Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D02_Vizija_Sistema.docx, Algoritam: XTEA"}
+{"Timestamp":"2026-02-12T01:47:16.9073974Z","Category":"Gre\u0161ka","Action":"Dekripcija neuspe\u0161na","Details":"System.Exception: He\u0161 verifikacija neuspe\u0161na.\r\n   at ZastitaAPI.Services.CryptoService.DecryptFile(Byte[] encryptedFileData, String algorithm, Byte[] key, FileMetadata\u0026 metadata)\r\n   at ZastitaAPI.Controllers.CryptoController.DecryptFile(IFormFile file, String algorithm, String key)"}
+{"Timestamp":"2026-02-12T01:51:36.7992437Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D05_Arh_projekat_Binky.docx, Algoritam: XTEA"}
+{"Timestamp":"2026-02-12T01:51:50.1745224Z","Category":"Dekripcija","Action":"Ru\u010Dna dekripcija","Details":"Fajl: D05_Arh_projekat_Binky.docx, Algoritam: XTEA"}
+{"Timestamp":"2026-02-12T01:52:16.7099105Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D05_Arh_projekat_Binky.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T01:52:31.3895574Z","Category":"Dekripcija","Action":"Ru\u010Dna dekripcija","Details":"Fajl: D05_Arh_projekat_Binky.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T01:53:00.3239643Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D05_Arh_projekat_Binky.docx, Algoritam: OFB"}
+{"Timestamp":"2026-02-12T01:53:16.1768103Z","Category":"Gre\u0161ka","Action":"Dekripcija neuspe\u0161na","Details":"System.ArgumentException: Nepodr\u017Ean algoritam.\r\n   at ZastitaAPI.Services.CryptoService.DecryptFile(Byte[] encryptedFileData, String algorithm, Byte[] key, FileMetadata\u0026 metadata)\r\n   at ZastitaAPI.Controllers.CryptoController.DecryptFile(IFormFile file, String algorithm, String key)"}
+{"Timestamp":"2026-02-12T01:54:04.6322562Z","Category":"Dekripcija","Action":"Ru\u010Dna dekripcija","Details":"Fajl: D05_Arh_projekat_Binky.docx, Algoritam: OFB"}
+{"Timestamp":"2026-02-12T01:57:33.4915047Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T01:57:33.4937718Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T01:57:33.4951822Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T01:57:47.7606552Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 58092 bajtova"}
+{"Timestamp":"2026-02-12T01:57:47.9039024Z","Category":"TCP","Action":"Dekripcija neuspe\u0161na","Details":"Gre\u0161ka: He\u0161 verifikacija neuspe\u0161na. Proverite da li je klju\u010D ispravan."}
+{"Timestamp":"2026-02-12T02:04:04.5981905Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 373195 bajtova"}
+{"Timestamp":"2026-02-12T02:04:05.5752876Z","Category":"TCP","Action":"Dekripcija neuspe\u0161na","Details":"Gre\u0161ka: He\u0161 verifikacija neuspe\u0161na. Proverite da li je klju\u010D ispravan."}
+{"Timestamp":"2026-02-12T02:06:42.6522537Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D06_Plan_testiranja.doc, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T02:07:22.1417797Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027D06_Plan_testiranja.doc.encrypted\u0027 na adresu localhost:5000."}
+{"Timestamp":"2026-02-12T02:07:24.1865282Z","Category":"TCP","Action":"Fajl poslat","Details":"D06_Plan_testiranja.doc.encrypted (182509 B) \u2192 localhost:5000"}
+{"Timestamp":"2026-02-12T02:10:07.3724793Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T02:10:07.3744533Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T02:10:07.3755631Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T02:10:10.442333Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 771675 bajtova"}
+{"Timestamp":"2026-02-12T02:10:12.4824263Z","Category":"TCP","Action":"Dekripcija neuspe\u0161na","Details":"Gre\u0161ka: He\u0161 verifikacija neuspe\u0161na. Proverite da li je klju\u010D ispravan."}
+{"Timestamp":"2026-02-12T02:12:59.4072523Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 771675 bajtova"}
+{"Timestamp":"2026-02-12T02:13:01.4627033Z","Category":"TCP","Action":"Dekripcija neuspe\u0161na","Details":"Gre\u0161ka: He\u0161 verifikacija neuspe\u0161na. Proverite da li je klju\u010D ispravan."}
+{"Timestamp":"2026-02-12T02:14:42.2058921Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 771675 bajtova"}
+{"Timestamp":"2026-02-12T02:14:44.4385613Z","Category":"TCP","Action":"Dekripcija neuspe\u0161na","Details":"Gre\u0161ka: He\u0161 verifikacija neuspe\u0161na. Proverite da li je klju\u010D ispravan."}
+{"Timestamp":"2026-02-12T02:16:07.8747853Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 771675 bajtova"}
+{"Timestamp":"2026-02-12T02:16:09.9110698Z","Category":"TCP","Action":"Dekripcija neuspe\u0161na","Details":"Gre\u0161ka: He\u0161 verifikacija neuspe\u0161na. Proverite da li je klju\u010D ispravan."}
+{"Timestamp":"2026-02-12T02:21:49.7464215Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 771675 bajtova"}
+{"Timestamp":"2026-02-12T02:21:51.4439989Z","Category":"TCP","Action":"Dekripcija neuspe\u0161na","Details":"Gre\u0161ka: He\u0161 verifikacija neuspe\u0161na. Proverite da li je klju\u010D ispravan."}
+{"Timestamp":"2026-02-12T02:27:15.0855094Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 771675 bajtova"}
+{"Timestamp":"2026-02-12T02:27:16.7937029Z","Category":"TCP","Action":"Dekripcija neuspe\u0161na","Details":"Gre\u0161ka: He\u0161 verifikacija neuspe\u0161na. Proverite da li je klju\u010D ispravan."}
+{"Timestamp":"2026-02-12T02:27:46.0718446Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T02:27:46.0747578Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T02:27:46.0766691Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T02:27:51.3061661Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 771675 bajtova"}
+{"Timestamp":"2026-02-12T02:27:52.9653056Z","Category":"TCP","Action":"Dekripcija neuspe\u0161na","Details":"Gre\u0161ka: He\u0161 verifikacija neuspe\u0161na. Proverite da li je klju\u010D ispravan."}
+{"Timestamp":"2026-02-12T10:30:35.2260057Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T10:30:35.2439024Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T10:32:25.3435559Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 224 bajtova"}
+{"Timestamp":"2026-02-12T10:32:25.3563995Z","Category":"TCP","Action":"Gre\u0161ka u obradi klijenta","Details":"Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection."}
+{"Timestamp":"2026-02-12T11:01:42.2476115Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T11:01:42.2671188Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T11:01:42.2703757Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T11:02:41.7054455Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 224 bajtova"}
+{"Timestamp":"2026-02-12T11:02:41.7241473Z","Category":"TCP","Action":"Gre\u0161ka u obradi klijenta","Details":"Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection."}
+{"Timestamp":"2026-02-12T11:02:42.3318271Z","Category":"TCP","Action":"Gre\u0161ka u obradi klijenta","Details":"Array dimensions exceeded supported range."}
+{"Timestamp":"2026-02-12T11:07:01.3548371Z","Category":"TCP","Action":"Gre\u0161ka u obradi klijenta","Details":"Array dimensions exceeded supported range."}
+{"Timestamp":"2026-02-12T11:07:10.7206006Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T11:07:10.7226195Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T11:07:10.7244741Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T11:07:13.7930748Z","Category":"TCP","Action":"Gre\u0161ka u obradi klijenta","Details":"Array dimensions exceeded supported range."}
+{"Timestamp":"2026-02-12T11:09:38.3888012Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: wifipasw.txt, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T11:09:56.8022489Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T11:09:56.8056436Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T11:09:56.8070098Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T11:10:10.9355189Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027wifipasw.txt.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T11:10:13.0613887Z","Category":"TCP","Action":"Fajl poslat","Details":"wifipasw.txt.encrypted (344 B) \u2192 localhost:8888"}
+{"Timestamp":"2026-02-12T11:10:13.0614044Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 344 bajtova"}
+{"Timestamp":"2026-02-12T11:10:13.1420292Z","Category":"TCP","Action":"Dekripcija uspe\u0161na","Details":"Fajl: wifipasw.txt, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T11:10:13.1509433Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: wifipasw.txt, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T11:13:45.7426221Z","Category":"TCP","Action":"Gre\u0161ka u obradi klijenta","Details":"Array dimensions exceeded supported range."}
+{"Timestamp":"2026-02-12T11:13:51.925985Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T11:13:51.9275496Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T11:13:51.9292368Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T11:14:00.1649473Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 224 bajtova"}
+{"Timestamp":"2026-02-12T11:14:00.1766803Z","Category":"TCP","Action":"Gre\u0161ka u obradi klijenta","Details":"Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection."}
+{"Timestamp":"2026-02-12T11:18:02.5190208Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D02_Vizija_Sistema.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T11:19:41.3555025Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027D02_Vizija_Sistema.docx.encrypted\u0027 na adresu 10.66.114.87:5000."}
+{"Timestamp":"2026-02-12T11:19:41.4097097Z","Category":"TCP","Action":"Fajl poslat","Details":"D02_Vizija_Sistema.docx.encrypted (58072 B) \u2192 10.66.114.87:5000"}
+{"Timestamp":"2026-02-12T11:22:50.4146689Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: lv4 nbp.txt, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T11:23:23.5139872Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027lv4 nbp.txt.encrypted\u0027 na adresu 10.66.114.87:5000."}
+{"Timestamp":"2026-02-12T11:23:23.5953149Z","Category":"TCP","Action":"Fajl poslat","Details":"lv4 nbp.txt.encrypted (2611 B) \u2192 10.66.114.87:5000"}
+{"Timestamp":"2026-02-12T11:26:26.8398092Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027lv4 nbp.txt.encrypted\u0027 na adresu 10.66.114.87:5000."}
+{"Timestamp":"2026-02-12T11:26:27.1090166Z","Category":"TCP","Action":"Fajl poslat","Details":"lv4 nbp.txt.encrypted (2611 B) \u2192 10.66.114.87:5000"}
+{"Timestamp":"2026-02-12T11:28:43.5241759Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T11:28:43.5260013Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T11:28:43.5268849Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T11:29:05.8333725Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 0 bajtova"}
+{"Timestamp":"2026-02-12T11:29:05.8333776Z","Category":"TCP","Action":"Fajl primljen","Details":"Veli\u010Dina: 0 bajtova"}
+{"Timestamp":"2026-02-12T11:29:05.8419431Z","Category":"TCP","Action":"Gre\u0161ka u obradi klijenta","Details":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter \u0027startIndex\u0027)"}
+{"Timestamp":"2026-02-12T11:29:05.8419432Z","Category":"TCP","Action":"Gre\u0161ka u obradi klijenta","Details":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter \u0027startIndex\u0027)"}
+{"Timestamp":"2026-02-12T11:38:45.4858625Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T11:38:45.4984386Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T11:39:15.7092864Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T11:39:15.7141296Z","Category":"TCP","Action":"Gre\u0161ka","Details":"Arithmetic operation resulted in an overflow."}
+{"Timestamp":"2026-02-12T11:47:53.3772139Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T11:47:53.3821195Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T11:47:53.3828256Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T11:48:19.9007451Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T11:48:19.9029664Z","Category":"TCP","Action":"Gre\u0161ka","Details":"Arithmetic operation resulted in an overflow."}
+{"Timestamp":"2026-02-12T11:48:21.1833787Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T11:48:21.1844728Z","Category":"TCP","Action":"Gre\u0161ka","Details":"Arithmetic operation resulted in an overflow."}
+{"Timestamp":"2026-02-12T11:49:22.3007607Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T11:49:22.3026791Z","Category":"TCP","Action":"Gre\u0161ka","Details":"Arithmetic operation resulted in an overflow."}
+{"Timestamp":"2026-02-12T11:49:26.5890073Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T11:49:26.5897719Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T11:49:26.5906865Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T11:49:28.490415Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T11:49:28.4916177Z","Category":"TCP","Action":"Gre\u0161ka","Details":"Arithmetic operation resulted in an overflow."}
+{"Timestamp":"2026-02-12T11:58:36.6665812Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T11:58:36.6914678Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T11:58:36.8076688Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T11:58:36.8084249Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T11:58:36.8089659Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T11:58:40.9376223Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T11:58:40.9387777Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T12:04:26.3259335Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T12:04:26.3298165Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T12:04:26.3325308Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T12:04:29.6705443Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T12:04:29.6736512Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T12:11:34.8980661Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T12:11:34.9189848Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T12:11:36.2473833Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T12:11:36.2623622Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T12:11:39.1567662Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T12:11:39.1589493Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T12:12:09.6709957Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T12:12:09.6732372Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T12:12:50.6755733Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T12:12:50.6798632Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T12:24:26.6562224Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T12:24:26.673963Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T12:24:28.8218483Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T12:24:28.827834Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T12:31:25.7927368Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T12:31:25.7982068Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T12:31:25.7989782Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T12:31:27.6165865Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T12:31:27.6176335Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T12:35:45.9052811Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T12:35:45.9316745Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T12:35:52.1542734Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T12:35:52.1640861Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T12:37:28.5489792Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T12:37:28.5513439Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T12:37:28.5520265Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T12:37:29.3325592Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T12:37:29.3601968Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T12:39:53.2862431Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T12:39:53.2874466Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T12:39:53.288173Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T12:41:07.1551046Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 8B"}
+{"Timestamp":"2026-02-12T12:41:07.1569653Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T12:51:49.5679169Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T12:51:49.569903Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T12:51:49.5705843Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T12:52:19.4760163Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T12:52:19.4768722Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T12:52:19.4776916Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T12:52:22.016517Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T12:52:22.0175008Z","Category":"TCP","Action":"Zaustavljanje servera","Details":"TCP server je zaustavljen."}
+{"Timestamp":"2026-02-12T12:52:22.7642024Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T12:52:22.7669042Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T12:52:22.769923Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T12:52:22.8271067Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T12:52:22.8290066Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T12:53:20.6300696Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T12:53:20.6321301Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T12:53:20.6328745Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T12:53:30.7890403Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 5B"}
+{"Timestamp":"2026-02-12T12:53:30.7904022Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T13:11:54.0760802Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D05_Arh_projekat_Binky.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T13:12:10.7159517Z","Category":"Dekripcija","Action":"Ru\u010Dna dekripcija","Details":"Fajl: D05_Arh_projekat_Binky.docx"}
+{"Timestamp":"2026-02-12T13:12:38.1611261Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D05_Arh_projekat_Binky.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T13:13:14.7538476Z","Category":"Dekripcija","Action":"Ru\u010Dna dekripcija","Details":"Fajl: D05_Arh_projekat_Binky.docx"}
+{"Timestamp":"2026-02-12T13:13:54.0127517Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T13:13:54.0153789Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T13:13:54.0166475Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T13:14:07.7086387Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 13B"}
+{"Timestamp":"2026-02-12T13:14:07.7103817Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T13:17:45.9080365Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T13:17:45.9098052Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T13:17:45.912403Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T13:18:43.611381Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: proba.txt, Podaci: 13B"}
+{"Timestamp":"2026-02-12T13:18:43.6240615Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: proba.txt, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T13:20:20.7443321Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T13:20:20.745785Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T13:20:20.7468671Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T13:20:40.2601295Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: DSC_2153.JPG, Podaci: 7222772B"}
+{"Timestamp":"2026-02-12T13:20:40.2633834Z","Category":"TCP","Action":"Gre\u0161ka","Details":"XTEA-OFB klju\u010D mora biti 16B."}
+{"Timestamp":"2026-02-12T13:20:45.7816803Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T13:20:45.7830587Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T13:20:45.7843278Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T13:21:01.784829Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: DSC_2153.JPG, Podaci: 7222772B"}
+{"Timestamp":"2026-02-12T13:21:01.7887599Z","Category":"TCP","Action":"Gre\u0161ka","Details":"XTEA-OFB klju\u010D mora biti 16B."}
+{"Timestamp":"2026-02-12T13:23:13.1115549Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: D02_Vizija_Sistema.docx, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T13:23:20.6409029Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T13:23:20.6420073Z","Category":"TCP","Action":"Zaustavljanje servera","Details":"TCP server je zaustavljen."}
+{"Timestamp":"2026-02-12T13:23:46.0131446Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027D02_Vizija_Sistema.docx.encrypted\u0027 na adresu 10.66.114.87:5000."}
+{"Timestamp":"2026-02-12T13:23:46.0577034Z","Category":"TCP","Action":"Fajl poslat","Details":"D02_Vizija_Sistema.docx.encrypted \u2192 10.66.114.87:5000"}
+{"Timestamp":"2026-02-12T13:33:34.8448332Z","Category":"FileSystemWatcher","Action":"Pokrenuto","Details":"Posmatramo: Target, Output: X, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T13:33:34.8472974Z","Category":"FSW","Action":"Pokretanje","Details":"FSW je pokrenut: Target"}
+{"Timestamp":"2026-02-12T13:34:12.9437948Z","Category":"FileSystemWatcher","Action":"FileDetected","Details":"Fajl detektovan: Target\\D02_Vizija_Sistema.docx"}
+{"Timestamp":"2026-02-12T13:34:13.3080814Z","Category":"FileSystemWatcher","Action":"AutomatskiEncrypt","Details":"Input: Target\\D02_Vizija_Sistema.docx, Output: X\\D02_Vizija_Sistema.docx.encrypted, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T13:34:14.3182137Z","Category":"FileSystemWatcher","Action":"FileDetected","Details":"Fajl detektovan: Target\\D04_Spec_Zahteva.docx"}
+{"Timestamp":"2026-02-12T13:34:16.0107142Z","Category":"FileSystemWatcher","Action":"AutomatskiEncrypt","Details":"Input: Target\\D04_Spec_Zahteva.docx, Output: X\\D04_Spec_Zahteva.docx.encrypted, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T13:34:17.0213117Z","Category":"FileSystemWatcher","Action":"FileDetected","Details":"Fajl detektovan: Target\\D05_Arh_projekat_Binky.docx"}
+{"Timestamp":"2026-02-12T13:34:19.8623312Z","Category":"FileSystemWatcher","Action":"AutomatskiEncrypt","Details":"Input: Target\\D05_Arh_projekat_Binky.docx, Output: X\\D05_Arh_projekat_Binky.docx.encrypted, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T13:34:20.8723699Z","Category":"FileSystemWatcher","Action":"FileDetected","Details":"Fajl detektovan: Target\\D06_Plan_testiranja.doc"}
+{"Timestamp":"2026-02-12T13:34:21.7017932Z","Category":"FileSystemWatcher","Action":"AutomatskiEncrypt","Details":"Input: Target\\D06_Plan_testiranja.doc, Output: X\\D06_Plan_testiranja.doc.encrypted, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T13:34:22.7197733Z","Category":"FileSystemWatcher","Action":"FileDetected","Details":"Fajl detektovan: Target\\D08_Kor_Uputstvo.docx"}
+{"Timestamp":"2026-02-12T13:34:32.7977492Z","Category":"FileSystemWatcher","Action":"AutomatskiEncrypt","Details":"Input: Target\\D08_Kor_Uputstvo.docx, Output: X\\D08_Kor_Uputstvo.docx.encrypted, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T13:34:45.4507472Z","Category":"FileSystemWatcher","Action":"Zaustavljeno","Details":"FSW zaustavljeno"}
+{"Timestamp":"2026-02-12T13:34:45.4516371Z","Category":"FSW","Action":"Zaustavljanje","Details":"FSW je zaustavljen preko API poziva."}
+{"Timestamp":"2026-02-12T13:39:30.4694484Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: Prituzbalat.pdf, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T13:42:39.3565526Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: Prituzbalat.pdf, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T13:42:59.4481094Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027Prituzbalat.pdf (1).encrypted\u0027 na adresu 10.66.114.87:5000."}
+{"Timestamp":"2026-02-12T13:42:59.4980567Z","Category":"TCP","Action":"Fajl poslat","Details":"Prituzbalat.pdf (1).encrypted \u2192 10.66.114.87:5000"}
+{"Timestamp":"2026-02-12T13:43:18.7501011Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027Prituzbalat.pdf (1).encrypted\u0027 na adresu 10.66.114.87:5000."}
+{"Timestamp":"2026-02-12T13:43:18.7867569Z","Category":"TCP","Action":"Fajl poslat","Details":"Prituzbalat.pdf (1).encrypted \u2192 10.66.114.87:5000"}
+{"Timestamp":"2026-02-12T13:51:05.3986619Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027Prituzbalat.pdf (1).encrypted\u0027 na adresu 10.66.114.87:5000."}
+{"Timestamp":"2026-02-12T13:51:05.4977906Z","Category":"TCP","Action":"Fajl poslat","Details":"Prituzbalat.pdf (1).encrypted \u2192 10.66.114.87:5000"}
+{"Timestamp":"2026-02-12T13:57:42.4239205Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: XTEA"}
+{"Timestamp":"2026-02-12T13:57:58.1438403Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T13:57:58.145133Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T13:57:58.1464321Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T13:58:06.0029151Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027IMG_6352.JPG.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T13:58:08.097593Z","Category":"TCP","Action":"Fajl poslat","Details":"IMG_6352.JPG.encrypted \u2192 localhost:8888"}
+{"Timestamp":"2026-02-12T13:58:08.1013304Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG.encrypted, Podaci: 614230B"}
+{"Timestamp":"2026-02-12T13:58:08.1024363Z","Category":"TCP","Action":"Gre\u0161ka","Details":"Nepodr\u017Ean algoritam: Plain"}
+{"Timestamp":"2026-02-12T14:05:08.8510997Z","Category":"Gre\u0161ka","Action":"Enkripcija neuspe\u0161na","Details":"System.ArgumentException: XTEA-OFB klju\u010D mora biti 16B.\r\n   at ZastitaAPI.Algorithms.OFBMode.Encrypt(Byte[] plaintext, Byte[] key, Byte[] IV)\r\n   at ZastitaAPI.Services.CryptoService.EncryptFile(Byte[] fileData, String fileName, String algorithm, Byte[] key, FileMetadata\u0026 metadata)\r\n   at ZastitaAPI.Controllers.CryptoController.EncryptFile(IFormFile file, String algorithm, String key)"}
+{"Timestamp":"2026-02-12T14:05:14.1794386Z","Category":"Gre\u0161ka","Action":"Enkripcija neuspe\u0161na","Details":"System.ArgumentException: XTEA-OFB klju\u010D mora biti 16B.\r\n   at ZastitaAPI.Algorithms.OFBMode.Encrypt(Byte[] plaintext, Byte[] key, Byte[] IV)\r\n   at ZastitaAPI.Services.CryptoService.EncryptFile(Byte[] fileData, String fileName, String algorithm, Byte[] key, FileMetadata\u0026 metadata)\r\n   at ZastitaAPI.Controllers.CryptoController.EncryptFile(IFormFile file, String algorithm, String key)"}
+{"Timestamp":"2026-02-12T14:05:26.3760857Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: XTEA"}
+{"Timestamp":"2026-02-12T14:05:45.3096056Z","Category":"Dekripcija","Action":"Ru\u010Dna dekripcija","Details":"Fajl: IMG_6352.JPG"}
+{"Timestamp":"2026-02-12T14:06:07.3270463Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T14:06:07.3281929Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T14:06:07.3289232Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T14:06:15.0054128Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027IMG_6352.JPG (1).encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T14:06:17.0738342Z","Category":"TCP","Action":"Fajl poslat","Details":"IMG_6352.JPG (1).encrypted \u2192 localhost:8888"}
+{"Timestamp":"2026-02-12T14:06:17.0739955Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG (1).encrypted, Podaci: 614230B"}
+{"Timestamp":"2026-02-12T14:06:17.0759066Z","Category":"TCP","Action":"Gre\u0161ka","Details":"Nepodr\u017Ean algoritam: Plain"}
+{"Timestamp":"2026-02-12T16:15:28.4421171Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T16:15:46.1686203Z","Category":"Dekripcija","Action":"Ru\u010Dna dekripcija","Details":"Fajl: IMG_6352.JPG"}
+{"Timestamp":"2026-02-12T16:16:13.0947335Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T16:16:13.1043635Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T16:16:24.2000745Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027IMG_6352.JPG.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T16:16:26.3099407Z","Category":"TCP","Action":"Fajl poslat","Details":"IMG_6352.JPG.encrypted \u2192 localhost:8888"}
+{"Timestamp":"2026-02-12T16:16:26.3151199Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG.encrypted, Podaci: 614228B"}
+{"Timestamp":"2026-02-12T16:16:26.3228019Z","Category":"TCP","Action":"Gre\u0161ka","Details":"Nepodr\u017Ean algoritam: Plain"}
+{"Timestamp":"2026-02-12T16:17:12.481689Z","Category":"Gre\u0161ka","Action":"Enkripcija neuspe\u0161na","Details":"System.ArgumentException: XTEA-OFB klju\u010D mora biti 16B.\r\n   at ZastitaAPI.Algorithms.OFBMode.Encrypt(Byte[] plaintext, Byte[] key, Byte[] IV) in C:\\Users\\nstoj\\Desktop\\ProjekatZastita\\backend\\ZastitaAPI\\Algorithms\\OFBMode.cs:line 17\r\n   at ZastitaAPI.Services.CryptoService.EncryptFile(Byte[] fileData, String fileName, String algorithm, Byte[] key, FileMetadata\u0026 metadata) in C:\\Users\\nstoj\\Desktop\\ProjekatZastita\\backend\\ZastitaAPI\\Services\\CryptoServices.cs:line 53\r\n   at ZastitaAPI.Controllers.CryptoController.EncryptFile(IFormFile file, String algorithm, String key) in C:\\Users\\nstoj\\Desktop\\ProjekatZastita\\backend\\ZastitaAPI\\Controllers\\CryptoController.cs:line 33"}
+{"Timestamp":"2026-02-12T16:17:18.9574894Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: XTEA"}
+{"Timestamp":"2026-02-12T16:17:40.2198945Z","Category":"Dekripcija","Action":"Ru\u010Dna dekripcija","Details":"Fajl: IMG_6352.JPG"}
+{"Timestamp":"2026-02-12T16:22:07.1789489Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: OFB"}
+{"Timestamp":"2026-02-12T16:22:20.4031569Z","Category":"Dekripcija","Action":"Ru\u010Dna dekripcija","Details":"Fajl: IMG_6352.JPG"}
+{"Timestamp":"2026-02-12T16:23:01.9531276Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: OFB"}
+{"Timestamp":"2026-02-12T16:23:14.4408994Z","Category":"Dekripcija","Action":"Ru\u010Dna dekripcija","Details":"Fajl: IMG_6352.JPG"}
+{"Timestamp":"2026-02-12T16:23:21.4154565Z","Category":"Gre\u0161ka","Action":"Dekripcija neuspe\u0161na","Details":"System.Exception: He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an.\r\n   at ZastitaAPI.Services.CryptoService.DecryptFile(Byte[] encryptedData, FileMetadata metadata, Byte[] key)\r\n   at ZastitaAPI.Controllers.CryptoController.DecryptFile(IFormFile file, String algorithm, String key)"}
+{"Timestamp":"2026-02-12T16:27:48.3522877Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T16:28:00.6461167Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T16:28:00.6490842Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T16:28:00.6511136Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T16:28:10.1256693Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027IMG_6352.JPG.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T16:28:12.1955178Z","Category":"TCP","Action":"Fajl poslat","Details":"IMG_6352.JPG.encrypted (A5/1) -\u003E localhost:8888"}
+{"Timestamp":"2026-02-12T16:28:12.197567Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG, Podaci: 613982B"}
+{"Timestamp":"2026-02-12T16:28:14.1918583Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: IMG_6352.JPG, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T16:29:20.3657398Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T16:29:34.2393802Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T16:29:34.241681Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T16:29:34.2426733Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T16:29:35.5472816Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T16:29:35.5484766Z","Category":"TCP","Action":"Zaustavljanje servera","Details":"TCP server je zaustavljen."}
+{"Timestamp":"2026-02-12T16:29:36.6356484Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T16:29:36.6371286Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T16:29:36.638142Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T16:29:46.0797887Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027IMG_6352.JPG.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T16:29:48.1443294Z","Category":"TCP","Action":"Fajl poslat","Details":"IMG_6352.JPG.encrypted (A5/1) -\u003E localhost:8888"}
+{"Timestamp":"2026-02-12T16:29:48.144764Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG, Podaci: 613982B"}
+{"Timestamp":"2026-02-12T16:29:50.1292734Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: IMG_6352.JPG, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T16:30:14.3445154Z","Category":"TCP","Action":"File obrisan","Details":"Fajl: IMG_6352.JPG"}
+{"Timestamp":"2026-02-12T16:30:29.9294796Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: OFB"}
+{"Timestamp":"2026-02-12T16:30:37.8948184Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T16:30:37.8959636Z","Category":"TCP","Action":"Zaustavljanje servera","Details":"TCP server je zaustavljen."}
+{"Timestamp":"2026-02-12T16:30:40.5588068Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T16:30:40.5619999Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T16:30:40.5649777Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T16:30:52.4583511Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027IMG_6352.JPG (1).encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T16:30:54.4900128Z","Category":"TCP","Action":"Fajl poslat","Details":"IMG_6352.JPG (1).encrypted (OFB) -\u003E localhost:8888"}
+{"Timestamp":"2026-02-12T16:30:54.4903093Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG, Podaci: 613982B"}
+{"Timestamp":"2026-02-12T16:30:54.703008Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: IMG_6352.JPG, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T16:31:22.9625863Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: OFB"}
+{"Timestamp":"2026-02-12T16:31:31.232911Z","Category":"TCP","Action":"File obrisan","Details":"Fajl: IMG_6352.JPG"}
+{"Timestamp":"2026-02-12T16:31:35.9468524Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T16:31:35.9486355Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T16:31:35.9508708Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T16:31:45.7394033Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027IMG_6352.JPG.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T16:31:47.7892648Z","Category":"TCP","Action":"Fajl poslat","Details":"IMG_6352.JPG.encrypted (OFB) -\u003E localhost:8888"}
+{"Timestamp":"2026-02-12T16:31:47.7896359Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG, Podaci: 613982B"}
+{"Timestamp":"2026-02-12T16:31:48.0060574Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: IMG_6352.JPG, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T16:32:09.0613052Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: XTEA"}
+{"Timestamp":"2026-02-12T16:32:24.0257667Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027IMG_6352.JPG.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T16:32:26.0866881Z","Category":"TCP","Action":"Fajl poslat","Details":"IMG_6352.JPG.encrypted (XTEA) -\u003E localhost:8888"}
+{"Timestamp":"2026-02-12T16:32:26.0868865Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG, Podaci: 613984B"}
+{"Timestamp":"2026-02-12T16:32:26.2700753Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: IMG_6352.JPG, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T16:32:51.2263142Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: XTEA"}
+{"Timestamp":"2026-02-12T16:32:59.1789027Z","Category":"TCP","Action":"File obrisan","Details":"Fajl: IMG_6352.JPG"}
+{"Timestamp":"2026-02-12T16:33:08.8950629Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T16:33:08.900758Z","Category":"TCP","Action":"Zaustavljanje servera","Details":"TCP server je zaustavljen."}
+{"Timestamp":"2026-02-12T16:33:09.6785006Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T16:33:09.6798631Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T16:33:09.6812115Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T16:33:17.3047736Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027IMG_6352.JPG (1).encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-12T16:33:19.3450457Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG, Podaci: 613984B"}
+{"Timestamp":"2026-02-12T16:33:19.3450456Z","Category":"TCP","Action":"Fajl poslat","Details":"IMG_6352.JPG (1).encrypted (XTEA) -\u003E localhost:8888"}
+{"Timestamp":"2026-02-12T16:33:19.5480462Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: IMG_6352.JPG, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T16:33:58.1120811Z","Category":"FileSystemWatcher","Action":"Pokrenuto","Details":"Posmatramo: Target, Output: X, Algoritam: XTEA"}
+{"Timestamp":"2026-02-12T16:33:58.1129471Z","Category":"FSW","Action":"Pokretanje","Details":"FSW je pokrenut: Target"}
+{"Timestamp":"2026-02-12T16:34:13.7602516Z","Category":"FileSystemWatcher","Action":"FileDetected","Details":"Fajl detektovan: Target\\IMG_6352.JPG"}
+{"Timestamp":"2026-02-12T16:34:14.0979959Z","Category":"FileSystemWatcher","Action":"AutomatskiEncrypt","Details":"Input: Target\\IMG_6352.JPG, Output: X\\IMG_6352.JPG.encrypted, Algoritam: XTEA"}
+{"Timestamp":"2026-02-12T21:22:13.2745746Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T21:22:13.3019995Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T21:22:29.3154093Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG, Podaci: 613990B"}
+{"Timestamp":"2026-02-12T21:22:31.1215512Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: IMG_6352.JPG, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T21:24:19.8368847Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: A5/1"}
+{"Timestamp":"2026-02-12T21:25:14.7309202Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027IMG_6352.JPG.encrypted.crdownload\u0027 na adresu localhost:5000."}
+{"Timestamp":"2026-02-12T21:25:16.8361097Z","Category":"TCP","Action":"Fajl poslat","Details":"IMG_6352.JPG.encrypted.crdownload (A5/1) -\u003E localhost:5000"}
+{"Timestamp":"2026-02-12T21:27:46.7677595Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: OFB"}
+{"Timestamp":"2026-02-12T21:28:39.192972Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027IMG_6352.JPG (1).encrypted\u0027 na adresu localhost:5000."}
+{"Timestamp":"2026-02-12T21:28:41.2362904Z","Category":"TCP","Action":"Fajl poslat","Details":"IMG_6352.JPG (1).encrypted (OFB) -\u003E localhost:5000"}
+{"Timestamp":"2026-02-12T21:30:03.2670374Z","Category":"Enkripcija","Action":"Ru\u010Dna enkripcija","Details":"Fajl: IMG_6352.JPG, Algoritam: XTEA"}
+{"Timestamp":"2026-02-12T21:30:53.1842121Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027IMG_6352.JPG (1).encrypted\u0027 na adresu localhost:5000."}
+{"Timestamp":"2026-02-12T21:30:55.2360266Z","Category":"TCP","Action":"Fajl poslat","Details":"IMG_6352.JPG (1).encrypted (XTEA) -\u003E localhost:5000"}
+{"Timestamp":"2026-02-12T21:33:10.3316588Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T21:33:10.3330745Z","Category":"TCP","Action":"Zaustavljanje servera","Details":"TCP server je zaustavljen."}
+{"Timestamp":"2026-02-12T21:33:11.0025145Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T21:33:11.0042395Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T21:33:11.0053371Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T21:33:16.9045566Z","Category":"TCP","Action":"Obri\u0161i primljene","Details":"Svi primljeni fajlovi su izbrisani."}
+{"Timestamp":"2026-02-12T21:33:20.5924307Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG, Podaci: 613992B"}
+{"Timestamp":"2026-02-12T21:33:20.7591809Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T21:34:26.8876894Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG, Podaci: 613990B"}
+{"Timestamp":"2026-02-12T21:34:27.099254Z","Category":"TCP","Action":"Gre\u0161ka","Details":"He\u0161 verifikacija neuspe\u0161na. Fajl je o\u0161te\u0107en ili je klju\u010D pogre\u0161an."}
+{"Timestamp":"2026-02-12T21:35:57.3401051Z","Category":"TCP","Action":"Server zaustavljen","Details":""}
+{"Timestamp":"2026-02-12T21:35:57.3423919Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T21:35:57.3437025Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T21:36:00.7325808Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG, Podaci: 613990B"}
+{"Timestamp":"2026-02-12T21:36:00.9306386Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: IMG_6352.JPG, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T21:36:50.3267346Z","Category":"TCP","Action":"Obri\u0161i primljene","Details":"Svi primljeni fajlovi su izbrisani."}
+{"Timestamp":"2026-02-12T21:37:00.8501786Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG, Podaci: 613992B"}
+{"Timestamp":"2026-02-12T21:37:01.0030919Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: IMG_6352.JPG, Dekriptovano: True"}
+{"Timestamp":"2026-02-12T22:23:38.2954478Z","Category":"TCP","Action":"Server pokrenut","Details":"Slu\u0161a na portu 8888"}
+{"Timestamp":"2026-02-12T22:23:38.3089648Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-12T22:23:48.8777169Z","Category":"TCP","Action":"File obrisan","Details":"Fajl: IMG_6352.JPG"}
+{"Timestamp":"2026-02-12T22:24:03.1590508Z","Category":"TCP","Action":"Fajl primljen","Details":"Naziv: IMG_6352.JPG, Podaci: 613990B"}
+{"Timestamp":"2026-02-12T22:24:05.1080952Z","Category":"TCP","Action":"Fajl primljen","Details":"Fajl: IMG_6352.JPG, Dekriptovano: True"}

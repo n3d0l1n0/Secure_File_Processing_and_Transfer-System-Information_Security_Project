@@ -1,0 +1,22 @@
+{"Timestamp":"2026-02-08T20:19:11.9599782Z","Category":"FileSystemWatcher","Action":"Started","Details":"Watching: Target, Output: X, Algorithm: XTEA-OFB"}
+{"Timestamp":"2026-02-08T20:19:11.9731775Z","Category":"FSW","Action":"Pokretanje","Details":"FSW je pokrenut. Nadgleda: Target"}
+{"Timestamp":"2026-02-08T20:19:22.0370881Z","Category":"TCP","Action":"ServerStarted","Details":"Listening on port 8888"}
+{"Timestamp":"2026-02-08T20:19:22.0425694Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-08T20:19:36.1770658Z","Category":"Encryption","Action":"ManualEncrypt","Details":"File: \u0417\u0430\u0448\u0442\u0438\u0442\u0430 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u0458\u0430 - \u043F\u0440\u043E\u0458\u0435\u043A\u0430\u0442 2025.pdf, Algorithm: A5/1"}
+{"Timestamp":"2026-02-08T20:20:23.8815968Z","Category":"Decryption","Action":"ManualDecrypt","Details":"File: \u0417\u0430\u0448\u0442\u0438\u0442\u0430 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u0458\u0430 - \u043F\u0440\u043E\u0458\u0435\u043A\u0430\u0442 2025.pdf, Algorithm: A5/1"}
+{"Timestamp":"2026-02-08T20:21:43.4215868Z","Category":"Encryption","Action":"ManualEncrypt","Details":"File: \u0417\u0430\u0448\u0442\u0438\u0442\u0430 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u0458\u0430 - \u043F\u0440\u043E\u0458\u0435\u043A\u0430\u0442 2025.pdf, Algorithm: XTEA-OFB"}
+{"Timestamp":"2026-02-08T20:22:04.1643206Z","Category":"Decryption","Action":"ManualDecrypt","Details":"File: \u0417\u0430\u0448\u0442\u0438\u0442\u0430 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u0458\u0430 - \u043F\u0440\u043E\u0458\u0435\u043A\u0430\u0442 2025.pdf, Algorithm: XTEA-OFB"}
+{"Timestamp":"2026-02-08T20:22:48.9847782Z","Category":"Error","Action":"EncryptionFailed","Details":"System.FormatException: The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.\r\n   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)\r\n   at System.Convert.FromBase64String(String s)\r\n   at ZastitaAPI.Controllers.CryptoController.EncryptFile(IFormFile file, String algorithm, String key)"}
+{"Timestamp":"2026-02-08T20:22:51.9887198Z","Category":"Encryption","Action":"ManualEncrypt","Details":"File: \u0417\u0430\u0448\u0442\u0438\u0442\u0430 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u0458\u0430 - \u043F\u0440\u043E\u0458\u0435\u043A\u0430\u0442 2025.pdf, Algorithm: XTEA"}
+{"Timestamp":"2026-02-08T20:23:29.3183038Z","Category":"Decryption","Action":"ManualDecrypt","Details":"File: \u0417\u0430\u0448\u0442\u0438\u0442\u0430 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u0458\u0430 - \u043F\u0440\u043E\u0458\u0435\u043A\u0430\u0442 2025.pdf, Algorithm: XTEA"}
+{"Timestamp":"2026-02-08T20:25:59.665393Z","Category":"TCP","Action":"ServerStopped","Details":"TCP server stopped"}
+{"Timestamp":"2026-02-08T20:25:59.6671261Z","Category":"TCP","Action":"ServerStarted","Details":"Listening on port 8888"}
+{"Timestamp":"2026-02-08T20:25:59.668203Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-08T20:26:13.2495898Z","Category":"TCP","Action":"ServerStopped","Details":"TCP server stopped"}
+{"Timestamp":"2026-02-08T20:26:13.2508944Z","Category":"TCP","Action":"ServerStarted","Details":"Listening on port 8888"}
+{"Timestamp":"2026-02-08T20:26:13.2524278Z","Category":"TCP","Action":"Pokretanje servera","Details":"TCP server je pokrenut na portu 8888."}
+{"Timestamp":"2026-02-08T20:26:54.60591Z","Category":"Encryption","Action":"ManualEncrypt","Details":"File: Youtube\u017Dalba-Ep1.jpeg, Algorithm: A5/1"}
+{"Timestamp":"2026-02-08T20:27:13.7624045Z","Category":"TCP","Action":"Slanje fajla","Details":"Slanje fajla \u0027Youtube\u017Dalba-Ep1.jpeg.encrypted\u0027 na adresu localhost:8888."}
+{"Timestamp":"2026-02-08T20:27:16.073595Z","Category":"TCP","Action":"FileSent","Details":"File: Youtube\u017Dalba-Ep1.jpeg.encrypted, Size: 235966 bytes, Destination: localhost:8888"}
+{"Timestamp":"2026-02-08T20:27:16.0744137Z","Category":"TCP","Action":"FileReceived","Details":"Size: 235966 bytes"}
+{"Timestamp":"2026-02-08T20:27:16.0863908Z","Category":"TCP","Action":"FileReceivedEvent","Details":"File: Youtube\u017Dalba-Ep1.jpeg"}

@@ -1,0 +1,198 @@
+{
+  "Timestamp": "2026-02-07T17:00:49.2882784Z",
+  "Category": "Encryption",
+  "Action": "ManualEncrypt",
+  "Details": "File: images.png, Algorithm: A5/1"
+}
+{
+  "Timestamp": "2026-02-07T17:01:25.288222Z",
+  "Category": "Decryption",
+  "Action": "ManualDecrypt",
+  "Details": "File: images.png, Algorithm: A5/1"
+}
+{
+  "Timestamp": "2026-02-07T17:07:55.5015696Z",
+  "Category": "FileSystemWatcher",
+  "Action": "Started",
+  "Details": "Watching: Target"
+}
+{
+  "Timestamp": "2026-02-07T17:08:05.4489939Z",
+  "Category": "Encryption",
+  "Action": "ManualEncrypt",
+  "Details": "File: images.png, Algorithm: A5/1"
+}
+{
+  "Timestamp": "2026-02-07T17:08:12.5366274Z",
+  "Category": "Decryption",
+  "Action": "ManualDecrypt",
+  "Details": "File: images.png, Algorithm: A5/1"
+}
+{
+  "Timestamp": "2026-02-07T17:14:32.1183679Z",
+  "Category": "FileSystemWatcher",
+  "Action": "Stopped",
+  "Details": "FSW stopped"
+}
+{
+  "Timestamp": "2026-02-07T17:14:32.1224499Z",
+  "Category": "FileSystemWatcher",
+  "Action": "Started",
+  "Details": "Watching: Target, Output: X, Algorithm: A5/1"
+}
+{
+  "Timestamp": "2026-02-07T17:15:15.6554659Z",
+  "Category": "FileSystemWatcher",
+  "Action": "FileDetected",
+  "Details": "File detected: Target\\images.png"
+}
+{
+  "Timestamp": "2026-02-07T17:15:15.6813563Z",
+  "Category": "FileSystemWatcher",
+  "Action": "AutoEncrypt",
+  "Details": "Input: Target\\images.png, Output: X\\images.png.encrypted, Algorithm: A5/1"
+}
+{
+  "Timestamp": "2026-02-07T17:17:10.4699299Z",
+  "Category": "TCP",
+  "Action": "ServerStarted",
+  "Details": "Listening on port 8888"
+}
+{
+  "Timestamp": "2026-02-07T17:17:38.697037Z",
+  "Category": "TCP",
+  "Action": "ServerStopped",
+  "Details": "TCP server stopped"
+}
+{
+  "Timestamp": "2026-02-07T17:17:38.6997167Z",
+  "Category": "TCP",
+  "Action": "ServerStarted",
+  "Details": "Listening on port 8888"
+}
+{
+  "Timestamp": "2026-02-07T17:17:53.844189Z",
+  "Category": "TCP",
+  "Action": "FileSent",
+  "Details": "File: \u0417\u0430\u0448\u0442\u0438\u0442\u0430 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u0458\u0430 - \u043F\u0440\u043E\u0458\u0435\u043A\u0430\u0442 2025.pdf, Size: 172967 bytes, Destination: localhost:8888"
+}
+{
+  "Timestamp": "2026-02-07T17:17:53.8447464Z",
+  "Category": "TCP",
+  "Action": "FileReceived",
+  "Details": "Size: 172967 bytes"
+}
+{
+  "Timestamp": "2026-02-07T17:17:53.8543195Z",
+  "Category": "TCP",
+  "Action": "Error",
+  "Details": "Source array was not long enough. Check the source index, length, and the array\u0027s lower bounds. (Parameter \u0027sourceArray\u0027)"
+}
+{
+  "Timestamp": "2026-02-07T17:18:50.5321021Z",
+  "Category": "TCP",
+  "Action": "FileSent",
+  "Details": "File: \u0417\u0430\u0448\u0442\u0438\u0442\u0430 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u0458\u0430 - \u043F\u0440\u043E\u0458\u0435\u043A\u0430\u0442 2025.pdf, Size: 172967 bytes, Destination: localhost:8888"
+}
+{
+  "Timestamp": "2026-02-07T17:18:50.5322522Z",
+  "Category": "TCP",
+  "Action": "FileReceived",
+  "Details": "Size: 172967 bytes"
+}
+{
+  "Timestamp": "2026-02-07T17:18:50.5390853Z",
+  "Category": "TCP",
+  "Action": "Error",
+  "Details": "Source array was not long enough. Check the source index, length, and the array\u0027s lower bounds. (Parameter \u0027sourceArray\u0027)"
+}
+{
+  "Timestamp": "2026-02-07T17:19:01.9980657Z",
+  "Category": "TCP",
+  "Action": "Error",
+  "Details": "Array dimensions exceeded supported range."
+}
+{
+  "Timestamp": "2026-02-07T17:19:03.0766572Z",
+  "Category": "TCP",
+  "Action": "Error",
+  "Details": "Array dimensions exceeded supported range."
+}
+{
+  "Timestamp": "2026-02-07T17:19:03.0788425Z",
+  "Category": "TCP",
+  "Action": "Error",
+  "Details": "Array dimensions exceeded supported range."
+}
+{
+  "Timestamp": "2026-02-07T17:19:03.3839153Z",
+  "Category": "TCP",
+  "Action": "Error",
+  "Details": "Array dimensions exceeded supported range."
+}
+{
+  "Timestamp": "2026-02-07T17:19:03.6422515Z",
+  "Category": "TCP",
+  "Action": "Error",
+  "Details": "Array dimensions exceeded supported range."
+}
+{
+  "Timestamp": "2026-02-07T17:20:04.5179627Z",
+  "Category": "TCP",
+  "Action": "FileReceived",
+  "Details": "Size: 0 bytes"
+}
+{
+  "Timestamp": "2026-02-07T17:20:04.5233508Z",
+  "Category": "TCP",
+  "Action": "Error",
+  "Details": "Index was out of range. Must be non-negative and less than the size of the collection. (Parameter \u0027startIndex\u0027)"
+}
+{
+  "Timestamp": "2026-02-07T17:51:20.6870859Z",
+  "Category": "FileSystemWatcher",
+  "Action": "Stopped",
+  "Details": "FSW stopped"
+}
+{
+  "Timestamp": "2026-02-07T17:51:20.6924389Z",
+  "Category": "FileSystemWatcher",
+  "Action": "Started",
+  "Details": "Watching: Target, Output: X, Algorithm: XTEA-OFB"
+}
+{
+  "Timestamp": "2026-02-07T17:51:20.6933227Z",
+  "Category": "FSW",
+  "Action": "Pokretanje",
+  "Details": "FSW je pokrenut. Nadgleda: Target"
+}
+{
+  "Timestamp": "2026-02-07T17:51:28.2375597Z",
+  "Category": "TCP",
+  "Action": "ServerStopped",
+  "Details": "TCP server stopped"
+}
+{
+  "Timestamp": "2026-02-07T17:51:28.2404158Z",
+  "Category": "TCP",
+  "Action": "ServerStarted",
+  "Details": "Listening on port 8888"
+}
+{
+  "Timestamp": "2026-02-07T17:51:28.2412102Z",
+  "Category": "TCP",
+  "Action": "Pokretanje servera",
+  "Details": "TCP server je pokrenut na portu 8888."
+}
+{
+  "Timestamp": "2026-02-07T17:51:33.1028278Z",
+  "Category": "TCP",
+  "Action": "ServerStopped",
+  "Details": "TCP server stopped"
+}
+{
+  "Timestamp": "2026-02-07T17:51:33.1035402Z",
+  "Category": "TCP",
+  "Action": "Zaustavljanje servera",
+  "Details": "TCP server je zaustavljen."
+}
